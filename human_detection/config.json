@@ -1,0 +1,11 @@
+{
+  "threshold_high": 0.6,
+  "threshold_medium": 0.5,
+  "threshold_low": 0.4,
+  "voice_enabled": true,
+  "voice_volume": 0.8,
+  "voice_rate": 150,
+  "fullscreen": true,
+  "skip_frames": 15,
+  "resize_factor": 0.4
+}
